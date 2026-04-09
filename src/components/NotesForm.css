@@ -1,0 +1,53 @@
+.notes-form {
+    margin-top: 30px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.text-input {
+  display: inline-block;
+  position: relative;
+  width: 50%;
+}
+
+.notes-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid black;
+  font-size: 14px;
+  resize: vertical;
+  font-family: inherit;
+  display: block;
+}
+
+.notes-form textarea:focus {
+  outline: none;
+  border-color: black;
+}
+
+.notes-form button {
+  background-color: white;
+  padding: 5px 15px;
+  border: 1px solid black;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 18px;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.notes-form button:disabled {
+  background-color: lightgray;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}

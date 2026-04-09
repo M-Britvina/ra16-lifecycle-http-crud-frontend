@@ -1,0 +1,33 @@
+.note-card {
+  background: white;
+  border: 1px solid black;
+  padding: 15px;
+  margin-top: 25px;
+  margin-right: 25px;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.note-content {
+  flex: 1;
+}
+
+.note-content p {
+  margin: 0 0 10px 0;
+  line-height: 1.5;
+}
+
+.delete-button {
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: white;
+  font-size: 24px;
+  cursor: pointer;
+  color: red;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: -20px;
+  right: -20px;
+}
